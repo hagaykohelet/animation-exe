@@ -1,0 +1,54 @@
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.magic-card {
+    background-color: black;
+    width: 200px;
+    height: 300px;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    animation: movement 1s ease-out,
+        slide 2s alternate-reverse  infinite ease-in-out ;
+    transition: background-color 1s, animation ;
+}
+
+.magic-card:hover {
+    background-color: rgb(155, 155, 6);
+    animation: rota 1s linear ;
+}
+
+
+@keyframes movement {
+    0% {
+        background-color: white;
+        transform: scale(0, 0);
+        opacity: 0;
+    }
+
+
+}
+
+@keyframes rota {
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+}
+
+
+@keyframes slide {
+    0% {
+        transform: translateX(-15%);
+    }
+
+    100% {
+        transform: translateX(15%);
+
+    }
+
+}
