@@ -10,8 +10,8 @@ body {
     height: 300px;
     border-radius: 12px;
     box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
-    animation: movement 1s ease-out,
-        slide 2s alternate-reverse  infinite ease-in-out ;
+    animation: movement 1s ease-out ,
+        slide 2s alternate-reverse  infinite ease-in-out 1s;
     transition: background-color 1s, animation ;
 }
 
